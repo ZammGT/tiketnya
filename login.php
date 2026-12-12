@@ -31,7 +31,8 @@ if(isset($_POST['login'])) {
 <body>
     <h1>Selamat Datang Di Halaman Login</h1>
     <p>Silahkan Login</p>
-    <form action="" method="post">
+    <div class="container">
+        <form action="" method="post">
         <label for="nama">Nama :</label>
         <input type="text" id="nama" name="nama" required>
         <br><br>
@@ -40,6 +41,8 @@ if(isset($_POST['login'])) {
         <br><br>
         <input type="submit" name="login" value="Login">
     </form>
-    <label>Belum Punya Akun?<a href="register.php">Daftar</a></label>
+    </div>
+    <p>Belum Punya Akun?<a href="register.php">Daftar</a></p>
+    
 </body>
 </html>

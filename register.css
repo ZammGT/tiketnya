@@ -47,12 +47,12 @@ input[type="password"]{
 input[type="text"]:focus,
 input[type="password"]:focus{
     outline: none;
-    border-color: #2563eb;
+    border-color: #0F42C0;
 }
 input[type="submit"]{
     width: 100%;
     padding: 12px;
-    background-color: #2563eb;
+    background-color: #0F42C0;
     color: #ffffff;
     border: none;
     border-radius: 8px;
@@ -61,10 +61,10 @@ input[type="submit"]{
     cursor: pointer;
 }
 input[type="submit"]:hover{
-    background-color: #1d4ed8;
+    background-color: #0F42C0;
 }
 a {
-    color: #2563eb;
+    color: #0F42C0;
     text-decoration: none;
     font-weight: bold;
 }

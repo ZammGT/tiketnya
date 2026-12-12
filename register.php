@@ -41,8 +41,6 @@ if(isset($_POST['register'])){
         <input type="submit" name="register" value="Daftar">
     </form>
     </div>
-    <div>
     <p>Sudah Punya Akun? <a href="login.php">Login</a></p>
-    </div>
 </body>
 </html>
