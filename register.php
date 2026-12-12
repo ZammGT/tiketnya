@@ -25,10 +25,12 @@ if(isset($_POST['register'])){
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Register</title>
+    <link rel="stylesheet" href="register.css">
 </head>
 <body>
     <h1>Selamat Datang Di Halaman Register</h1>
     <p>Silahkan Daftar</p>
+    <div class="card">
     <form action="" method="post">
         <label for="nama">Nama :</label>
         <input type="text" id="nama" name="nama" required>
@@ -38,5 +40,9 @@ if(isset($_POST['register'])){
         <br><br>
         <input type="submit" name="register" value="Daftar">
     </form>
+    </div>
+    <div>
+    <p>Sudah Punya Akun? <a href="login.php">Login</a></p>
+    </div>
 </body>
 </html>

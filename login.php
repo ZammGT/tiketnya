@@ -26,6 +26,7 @@ if(isset($_POST['login'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
+    <link rel="stylesheet" href="login.css">
 </head>
 <body>
     <h1>Selamat Datang Di Halaman Login</h1>
@@ -39,5 +40,6 @@ if(isset($_POST['login'])) {
         <br><br>
         <input type="submit" name="login" value="Login">
     </form>
+    <label>Belum Punya Akun?<a href="register.php">Daftar</a></label>
 </body>
 </html>
