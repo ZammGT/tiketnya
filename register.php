@@ -30,7 +30,7 @@ if(isset($_POST['register'])){
 <body>
     <h1>Selamat Datang Di Halaman Register</h1>
     <p>Silahkan Daftar</p>
-    <div class="card">
+    <div class="container">
     <form action="" method="post">
         <label for="nama">Nama :</label>
         <input type="text" id="nama" name="nama" required>
